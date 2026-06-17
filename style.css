@@ -39,7 +39,6 @@ body{
 
 .sakura{
     position:absolute;
-    z-index:1;
     font-size:28px;
     animation:caerSakura linear infinite;
 }
@@ -73,8 +72,7 @@ body{
 
     0%{
         transform:
-        translateY(-100px)
-        rotate(0deg);
+        translateY(-100px);
 
         opacity:0;
     }
@@ -104,7 +102,6 @@ body{
 .farol{
     position:absolute;
     top:0;
-    z-index:3;
     animation:balanceo 4s ease-in-out infinite;
 }
 
@@ -169,17 +166,16 @@ body{
     text-align:center;
     color:white;
     font-size:50px;
-    margin-top:20px;
+    font-family: inherit;
+    margin-top:45px;
 }
 
 /* BOWL */
 
 .bowl{
-    z-index:5;
     position:absolute;
     left:50%;
     bottom:120px;
-    transform:translateX(-50%);
     width:320px;
     height:170px;
     box-shadow:
@@ -196,9 +192,7 @@ body{
     position:absolute;
     width:100%;
     height:25px;
-    background:#d62828;
-    top:0;
-    left:0;
+    background:#b80202;
 }
 
 @keyframes flotar{
@@ -215,79 +209,93 @@ body{
 .caldo{
     position:absolute;
     width:260px;
-    height:60px;
+    height:65px;
     background:#f4b860;
     border-radius:50%;
     left:50%;
-    top:20px;
+    top:18px;
     box-shadow:0 0 20px rgba(255,255,255,.15);
     transform:translateX(-50%);
 }
 
-/* FIDEOS 
+/* Palillos */
 
-.fideos{
+.palillos{
     position:absolute;
-    width:160px;
-    height:100px;
-    left:50%;
-    top:-55px;
-    transform:translateX(-50%);
+    top:-153px;
+    left:210px;
 }
 
-@keyframes subirFideos{
+.palillo{
+    position:absolute;
+    width:8px;
+    height:180px;
+    background:linear-gradient(
+        to bottom,
+        #a06e40,
+        #66492e
+    );
+    border-radius:10px;
+}
+
+.p1{
+    transform:rotate(75deg);
+}
+
+.p2{
+    transform:rotate(65deg);
+    left:20px;
+    z-index:2;
+}
+
+.fideos-colgando{
+    position:absolute;
+    top:-55px;
+    left:145px;
+}
+
+.fideo{
+    position:absolute;
+    width:6px;
+    background:#f7d96b;
+    border-radius:10px;
+    animation:moverFideos 3s ease-in-out infinite;
+}
+
+.f1{
+    height:105px;
+    left:0;
+}
+
+.f2{
+    height:125px;
+    left:12px;
+    animation-delay:.2s;
+}
+
+.f3{
+    height:95px;
+    left:24px;
+    animation-delay:.4s;
+}
+
+.f4{
+    height:115px;
+    left:36px;
+    animation-delay:.6s;
+}
+
+@keyframes moverFideos{
 
     0%,100%{
         transform:translateY(0);
     }
 
     50%{
-        transform:translateY(-10px);
+        transform:translateY(-8px);
     }
 
 }
-
-@keyframes fideoMover{
-
-    0%,100%{
-        margin-top:0;
-    }
-
-    50%{
-        margin-top:-10px;
-    }
-
-}
-
-.onda{
-    position:absolute;
-    width:120px;
-    height:15px;
-    border:5px solid #f7d96b;
-    border-color:#f7d96b transparent transparent transparent;
-    border-radius:50%;
-    left:50%;
-    transform:translateX(-50%);
-}
-
-.onda1{ width:100px; top:0px; }
-.onda2{ width:120px; top:18px; }
-.onda3{ width:140px; top:36px; }
-.onda4{ width:120px; top:54px; }
-.onda5{ width:100px; top:72px; }
-
-@keyframes ondular{
-
-    0%,100%{
-        transform:rotate(-8deg);
-    }
-
-    50%{
-        transform:rotate(8deg);
-    }
-
-}
-*/
 
 /* HUEVO */
 
@@ -360,15 +368,15 @@ body{
 
 }
 
-.naruto{
+.vegetal{
     position:absolute;
     width:35px;
     height:35px;
-    background:white;
+    background:rgb(252, 239, 211);
     border-radius:50%;
 }
 
-.naruto::after{
+.vegetal::after{
     content:"";
     position:absolute;
     width:18px;
